@@ -3,7 +3,7 @@ use std::{ffi::c_void, ptr::null_mut};
 
 // rustdoc imports
 #[allow(unused_imports)]
-use crate::VK_VERSION_1_0;
+use crate::{VK_VERSION_1_0, VkSemaphoreTypeCreateInfo};
 
 /// Structure specifying parameters of a newly created semaphore
 ///
